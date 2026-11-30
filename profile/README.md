@@ -6,8 +6,8 @@ Web-, KI-Entwicklung und Automatisierungen.
 
 ## Unsere Projekte
 
-### [Papyrus Document Intelligence](https://papyrusai.de/)
-KI-gestützte Dokumentenanalyse und -verarbeitung. Extrahiert strukturierte Daten aus unstrukturierten Dokumenten.
+### [Dokumentenchat](https://dokumentenchat.de/)
+KI-gestützte Dokumentenanalyse und -verarbeitung. Extrahiert strukturierte Daten aus unstrukturierten Dokumenten und generiert Antworten auf Fragen.
 
 ### [Kileido](https://kileido.de/)
 Dokumentenverwaltung für Kindergärten.
